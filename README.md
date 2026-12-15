@@ -19,7 +19,7 @@ Public binary distribution repository for **GhostTok** (TikTok iOS runtime hooks
 
 ## Documentation
 
-- [Changelog](./CHANGELOG.md) · [Security Policy](./SECURITY.md)
+- [Changelog](./CHANGELOG.md) · [Install Notes](./INSTALL.md) · [Security Policy](./SECURITY.md)
 
 ## Downloads
 
