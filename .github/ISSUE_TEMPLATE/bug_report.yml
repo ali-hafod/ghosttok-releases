@@ -1,0 +1,36 @@
+name: Crash / Bug Report
+description: Report a launch crash or broken hook in GhostTok
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: GhostTok Version
+      placeholder: e.g. v2.0.2
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS Version & Device
+      placeholder: e.g. iOS 18.1, iPhone 14 Pro
+    validations:
+      required: true
+  - type: dropdown
+    id: signer
+    attributes:
+      label: Signing Method
+      options:
+        - Feather
+        - ESign
+        - Sideloadly
+        - TrollStore
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Crash / Bug Description
+    validations:
+      required: true
